@@ -1,6 +1,46 @@
 {
     "data": [
         {
+            "id": "cryptonews:1494744a1094b:0",
+            "title": "Ledger silent as researcher reports Taproot private-key flaw on pre-2.6.0 firmware",
+            "description": "<div class=\"body-bgeA9NCs body-pP5gm7BF content-pP5gm7BF\"><div class=\"symbolsContainer-rV5QygYP logosContainer-WbDJg_kR\" data-no-swipe=\"true\"></div><div><div class=\"\"><span><p><span>Security researcher Robert Clarke warned Thursday that Ledger firmware older than OS 2.6.0 can expose Bitcoin Taproot (bc1p) private keys, with only the Taproot balance taken in drained wallets.Key takeaways</span></p><ul class=\"list-fk7VSY1F list--padded-fk7VSY1F\"><li class=\"listItem-fk7VSY1F\"><span>Researcher Robert Clarke says pre-2.6.0 Ledger firmware can compromise Taproot private keys; only bc1p balances were taken.</span></li><li class=\"listItem-fk7VSY1F\"><span>Clarke says he sent full technical details and proof to Ledger’s security team, and Ledger has not publicly confirmed the issue.</span></li><li class=\"listItem-fk7VSY1F\"><span>Clarke says he will publish a write-up once users have moved funds; the attack is described as ongoing.</span></li></ul><p><span>Clarke, co-founder of the Bitcoin decentralized exchange Satflow, posted the warning . “I have confirmed that Ledger devices older than Ledger OS 2.6.0 can potentially compromise the Taproot private key under certain conditions; however, our research indicates Ledger seed phrases are not compromised,” he wrote.</span></p><p><span>🚨 Urgent security warning for Ledger users storing Bitcoin in a taproot (bc1p…) address. You should immediately:1️⃣ Update your Ledger: firmware and the Bitcoin app to the latest versions. If your device is running software older than Ledger OS 2.6.0, you are affected.2️⃣…— Robert Clarke (@robertjfclarke)</span></p><p><span>Bitcoin traded at $47,234 at 01:41 UTC on December 11, down 4.2% in 24 hours and 10.5% on the week as the sell-off continued.Bitcoin (BTC)24h7d30d1yAll timeProof in Ledger’s inbox, no public answer</span></p><p><span>The warning rests entirely on Clarke’s own analysis, and he has drawn a line under that. He said he sent full technical details and proof to Ledger’s security team, and that the finding was his own independent analysis rather than a Ledger confirmation. He credited two other researchers, @lifofifo and @hash_bender, for assistance in the investigation.</span></p><p><span>Ledger had not publicly acknowledged the issue, published a security bulletin or confirmed Clarke’s findings as of December 11, hours after the warning went out. That leaves affected owners acting on an independent researcher’s unverified analysis rather than a vendor advisory, and leaves open which Ledger models are affected and how many users or how much value has been drained.Only Taproot addresses were taken</span></p><p><span>Clarke described a narrow pattern in the cases he reviewed. “For the past several days I’ve been helping people whose taproot Bitcoin addresses were emptied. In each case only the Taproot address was taken. Balances on other addresses from the same seed phrase were left untouched,” he wrote.</span></p><p><span>Taproot is the Bitcoin upgrade activated in 2021 that introduced addresses beginning with bc1p. Those addresses can hold bitcoin as well as Ordinals collectibles and Runes tokens, which is why collectors are among the reported victims: Ordinals collector SuZhe said a friend’s Ledger, used with the Xverse wallet app, lost four NodeMonkes and a Runes balance from its Taproot address.</span></p><p><span>Udi Wertheimer of Taproot Wizards echoed the warning on X the same night, telling users of Taproot addresses on Ledger hardware with any software to upgrade firmware to 2.6.0 or newer and move funds to newly generated wallets. “Unfortunately my understanding is there’s a confirmed issue that allows certain taproot addresses on ledger devices to be emptied… please act as the attack seems to be ongoing,” he wrote. His “confirmed” reflects his own understanding, not an acknowledgment from Ledger, and the draining remains reported rather than verified by the vendor.</span></p><p><span>unfortunately my understanding is there’s a confirmed issue that allows certain taproot addresses on ledger devices to be emptiedif you’re using taproot addresses (bc1p…) on ledger hardware, with any software, with btc (or ordinals, runes, etc) you should1️⃣ upgrade your… — Udi Wertheimer (@udiWertheimer) Not the tampered-device wave</span></p><p><span>Former Mt. Gox CEO Mark Karpeles reviewed photos of one of the affected devices and said the Ledger was not physically compromised, which would separate this incident from the recent wave of tampered Ledger devices. That conclusion rests on photos of a single device.</span></p><p><span>Clarke’s remediation advice is two steps: update the Ledger’s firmware and its Bitcoin app to the latest versions, then move Taproot funds to a fresh, unused address on the device or, for best practice, to a fresh seed phrase generated on the device. Ledger OS 2.6.0 was released in November 2025 for certain models, so owners who have not updated since then are the ones at risk.</span></p><p><span>The next dated step is Clarke’s own: he said he will publish the technical write-up once users have had time to move their funds.</span></p></span></div></div></div>",
+            "link": "https://www.tradingview.com/news/cryptonews:1494744a1094b:0-ledger-silent-as-researcher-reports-taproot-private-key-flaw-on-pre-2-6-0-firmware/",
+            "pub_date": "2026-12-11 16:07:21",
+            "source": "CryptoNews",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "id": "tag:reuters.com,2026:newsml_AQN2MXGMD:0",
+            "title": "Lucid Recalling 27,826 U.S. Vehicles As Air Bag That Does Not Deploy Increases The Risk Of Injury In A Crash, NHTSA Says",
+            "description": "<div class=\"body-bgeA9NCs body-pP5gm7BF content-pP5gm7BF\"><div class=\"symbolsContainer-rV5QygYP logosContainer-WbDJg_kR\" data-no-swipe=\"true\"></div><div class=\"previewArea-WbDJg_kR\"><div class=\"bodyPreviewCut-WbDJg_kR\" inert=\"\"><span><ul class=\"list-fk7VSY1F list--padded-fk7VSY1F\"><li class=\"listItem-fk7VSY1F\"><p><span>LUCID USA, INC. IS RECALLING 27,826 U.S. VEHICLES - NHTSA</span></p></li><li class=\"listItem-fk7VSY1F\"><p><span>LUCID USA, INC. IS RECALLING SOME U.S.</span><span aria-hidden=\"true\" class=\"previewCut-WbDJg_kR\"><span> </span><span>VEHICLES AS AN AIR BAG THAT DOES NOT DEPLOY AS INTENDED INCREASES THE RISK OF INJURY IN A CRASH.- NHTSA</span></span></p></li></ul></span></div><div aria-hidden=\"true\" class=\"fade-lhdCbI4z\"></div></div></div>",
+            "link": "https://www.tradingview.com/news/reuters.com,2026:newsml_AQN2MXGMD:0-lucid-recalling-27-826-u-s-vehicles-as-air-bag-that-does-not-deploy-increases-the-risk-of-injury-in-a-crash-nhtsa-says/",
+            "pub_date": "2026-12-11 16:08:35",
+            "source": "Reuters",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "id": "modular_finance:a82265065de86:0",
+            "title": "Notification of managers’ and closely related parties’ transactions with Dampskibsselskabet NORDEN A/S’ shares in connection with share buy-back program",
+            "description": "<div class=\"body-bgeA9NCs body-pP5gm7BF content-pP5gm7BF\"><div class=\"symbolsContainer-rV5QygYP logosContainer-WbDJg_kR\" data-no-swipe=\"true\"></div><div><div class=\"\"><span><p><span>Company Announcement no. 289/2026 (December 11, 2026)</span></p><p><strong class=\"root-JN3UyTpO\"><span>In connection with the announced share buy-back program in NORDEN, A/S Motortramp continuously sells shares pro rata and the market is to be informed accordingly – see the attached file and announcements no. 252/2026.</span></strong></p><p><span>A/S Motortramp participates in NORDEN’s share buy-back program by selling shares pro rata in order to maintain the current ownership of just under 32% of the shares in NORDEN.</span></p><p><span>Kind regards,</span></p><p><span>Dampskibsselskabet NORDEN A/S</span></p><p><span>Anne Sofie Staunsbaek Veyhe</span></p><p><span>CFO</span></p><p><strong class=\"root-JN3UyTpO\"><span>For further information:</span></strong></p><p><span>Therese Möllevinge, Head of Investor Relations, tel.: +45 41 37 16 38, e-mail: </span><a class=\"link-jyUKmrZU icon-jyUKmrZU\" href=\"http://mailto:thm@norden.com\" rel=\"nofollow\" target=\"_blank\">thm@norden.com</a></p><p><span>Lasse Lilholt Raahauge, Head of Communications, tel.: +45 53 58 60 15, e-mail: lir@norden.com</span></p><p><strong class=\"root-JN3UyTpO\"><span>Attachments</span></strong></p><p><a class=\"link-jyUKmrZU icon-jyUKmrZU\" href=\"https://storage.mfn.se/58b236b2-32d0-4ae5-9f81-9e11c105ba86/no-289-managers-transactions-etc.pdf\" rel=\"nofollow\" target=\"_blank\">No 289 Managers Transactions Etc</a></p><p><a class=\"link-jyUKmrZU icon-jyUKmrZU\" href=\"https://storage.mfn.se/31266973-81d8-4590-9296-ebbc54d4a9c2/transactions-by-persons-discharging-managerial-responsibilities-and-persons.pdf\" rel=\"nofollow\" target=\"_blank\">Transactions By Persons Discharging Managerial Responsibilities And Persons</a></p></span></div></div></div>",
+            "link": "https://www.tradingview.com/news/modular_finance:a82265065de86:0-notification-of-managers-and-closely-related-parties-transactions-with-dampskibsselskabet-norden-a-s-shares-in-connection-with-share-buy-back-program/",
+            "pub_date": "2026-12-11 16:10:00",
+            "source": "MFN by Modular Finance",
+            "kind": 1,
+            "language": "en"
+        },
+        {
+            "id": "tradingview:7d410bd839d1b:0",
+            "title": "Dampskibsselskabet NORDEN A/S (DNORD) Reports Pro Rata Share Sales",
+            "description": "<div class=\"body-bgeA9NCs body-pP5gm7BF content-pP5gm7BF\"><div class=\"symbolsContainer-rV5QygYP logosContainer-WbDJg_kR\" data-no-swipe=\"true\"></div><div><div class=\"\"><span><p><span>A/S Motortramp continuously sells NORDEN shares pro rata in connection with the share buy-back program, maintaining its ownership at just under 32%.</span></p><p><strong class=\"root-JN3UyTpO\"><span>Material Details</span></strong></p><div class=\"tableContainer-ppPPGWWi\"><table class=\"table-ppPPGWWi\" data-no-swipe=\"true\"><tr><th><span>#</span></th><th><span>Detail</span></th><th><span>AI Analyst View</span></th></tr><tr><td><span>1</span></td><td><span>A/S Motortramp sells shares pro rata</span></td><td><span>The sales accompany the buyback and are intended to maintain Motortramp’s ownership, limiting the effect on its stake.</span></td></tr><tr><td><span>2</span></td><td><span>Ownership maintained at just under 32%</span></td><td><span>The release indicates no intended change in Motortramp’s ownership level; transaction quantities are in the attachment.</span></td></tr></table></div><p><strong class=\"root-JN3UyTpO\"><span>Context by AI Analyst</span></strong></p><p><span>This is a transaction disclosure tied to NORDEN’s announced share buy-back program, rather than a new change in ownership strategy. Further transaction disclosures or updates to the buy-back program would be needed to establish a larger catalyst.</span></p><p><span>Based on the original press release from Dampskibsselskabet NORDEN A/S distributed by MFN by Modular Finance.</span></p><section class=\"variant-secondary-Gmpzg_mv disclaimer-vMD6Mpww\"><b class=\"heading-wrapper-Gmpzg_mv\"><span class=\"heading-Gmpzg_mv\">Disclaimer</span></b><div class=\"content-Gmpzg_mv link-with-underline-Gmpzg_mv\"><span>This is an AI-generated summary and may contain inaccuracies. Summary is based on content distributed by MFN by Modular Finance. Please verify any important information with the original source. This information is not a recommendation for what you should do personally and does not constitute investment advice.</span></div></section></span></div></div></div>",
+            "link": "https://www.tradingview.com/news/tradingview:7d410bd839d1b:0-dampskibsselskabet-norden-a-s-dnord-reports-pro-rata-share-sales/",
+            "pub_date": "2026-12-11 16:10:00",
+            "source": "TradingView",
+            "kind": 1,
+            "language": "en"
+        },
+        {
             "id": "seekingalpha:453e3221c094b:0",
             "title": "Global Asset Management enters definitive agreements for 25-site distributed energy portfolio",
             "description": "<div class=\"body-bgeA9NCs body-pP5gm7BF content-pP5gm7BF\"><div class=\"symbolsContainer-rV5QygYP logosContainer-WbDJg_kR\" data-no-swipe=\"true\"></div><div><div class=\"\"><span><p><span>Global Asset Management Group </span><span> announced that its indirect wholly owned subsidiary, GAMG BESS, LLC, entered into </span><a class=\"link-jyUKmrZU icon-jyUKmrZU\" href=\"https://seekingalpha.com/pr/20756420-gamg-announces-definitive-agreements-for-25-project-distributed-energy-portfolio?utm_source=tradingview&amp;utm_medium=referral&amp;feed_item_type=news&amp;source=more_on\" rel=\"nofollow\" target=\"_blank\">definitive agreements</a><span> on December 8, 2026, for an initial portfolio of 25 planned distributed-energy projects at hotel and commercial host properties across Illinois, Pennsylvania, Ohio, West Virginia, and Kentucky.</span></p><p><span>The program integrates solar generation, battery energy storage systems (BESS), and electric-vehicle charging infrastructure, with each site separately documented and subject to individual financing, permitting, and engineering conditions.</span></p><p><span>Project schedules outline roughly $111.14M in estimated acquisition consideration ($74.09M cash and $37.04M in milestone-based Series B preferred stock), alongside overlapping schedules of $222.60M in aggregate EPC pricing, $145.14M in proposed construction funding, and $264.63M in total project budgets.</span></p><p><span>GAMG BESS acts as buyer and project-level obligor (without parent guarantees). Hotel SPV A, LLC serves as seller/developer, CF Breeze Management, LLC as EPC contractor, and NovaGrid, LLC as O&amp;M provider.</span></p><p><span>The initial tranche carries a $150M contractual construction-funding ceiling, and the projects plan to pursue financing under a broader, conditional capital-support framework of up to $525M, subject to underwriting and definitive agreements.</span></p><p><span>An initial project at Candlewood Suites in Dixon, Illinois, carries an approved budget of roughly $10.59M (including an $8.90M EPC contract) for ~520 kWdc of solar generation, a 5 MWh battery storage system, and four 150 kW DC fast chargers.</span></p><p><section class=\"variant-secondary-Gmpzg_mv disclaimer-vMD6Mpww\"><b class=\"heading-wrapper-Gmpzg_mv\"><span class=\"heading-Gmpzg_mv\">Disclaimer</span></b><div class=\"content-Gmpzg_mv link-with-underline-Gmpzg_mv\"><span>Content provided by Seeking Alpha is intended for information purposes only, and that Seeking Alpha does not offer any personalist investment advice and is not a licensed securities dealer, broker, US investment adviser or investment bank.</span></div></section></p></span></div></div></div>",
@@ -257,46 +297,6 @@
             "link": "https://www.tradingview.com/news/dpa_afx:10d9a34e95859:0-france-nov-natl-cpi-services-2-3-y-y-2-3-flash-2-6-oct/",
             "pub_date": "2026-12-11 16:00:02",
             "source": "dpa-AFX",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "id": "dpa_afx:e7fb9c4664a0c:0",
-            "title": "FRANCE NOV NATIONAL CPI 2.8% Y/Y (2.9% FLASH, 3.4% OCT)",
-            "description": "<div class=\"body-bgeA9NCs body-pP5gm7BF content-pP5gm7BF\"><div><div class=\"\"><span><p><span>Copyright RTT News/dpa-AFX</span></p></span></div></div></div>",
-            "link": "https://www.tradingview.com/news/dpa_afx:e7fb9c4664a0c:0-france-nov-national-cpi-2-8-y-y-2-9-flash-3-4-oct/",
-            "pub_date": "2026-12-11 16:00:02",
-            "source": "dpa-AFX",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "id": "dpa_afx:f71d0414da33e:0",
-            "title": "FRANCE NOV NATIONAL CPI -0.7% M/M (-0.7% FLASH, 0.4% OCT)",
-            "description": "<div class=\"body-bgeA9NCs body-pP5gm7BF content-pP5gm7BF\"><div><div class=\"\"><span><p><span>Copyright RTT News/dpa-AFX</span></p></span></div></div></div>",
-            "link": "https://www.tradingview.com/news/dpa_afx:f71d0414da33e:0-france-nov-national-cpi-0-7-m-m-0-7-flash-0-4-oct/",
-            "pub_date": "2026-12-11 16:00:02",
-            "source": "dpa-AFX",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "id": "dpa_afx:06850ebb61697:0",
-            "title": "MNI: FRANCE NOV FINAL HICP 3.1% Y/Y (3.2% FLASH, 3.7% OCT)",
-            "description": "<div class=\"body-bgeA9NCs body-pP5gm7BF content-pP5gm7BF\"><div><div class=\"\"><span><p><span>Copyright RTT News/dpa-AFX</span></p></span></div></div></div>",
-            "link": "https://www.tradingview.com/news/dpa_afx:06850ebb61697:0-mni-france-nov-final-hicp-3-1-y-y-3-2-flash-3-7-oct/",
-            "pub_date": "2026-12-11 16:00:07",
-            "source": "dpa-AFX",
-            "kind": 1,
-            "language": "en"
-        },
-        {
-            "id": "tag:reuters.com,2026:newsml_L1N47M072:0",
-            "title": "Japan futures rise to 2-month high, set for 3rd weekly gain",
-            "description": "<div class=\"body-bgeA9NCs body-pP5gm7BF content-pP5gm7BF\"><div class=\"symbolsContainer-rV5QygYP logosContainer-WbDJg_kR\" data-no-swipe=\"true\"></div><div class=\"previewArea-WbDJg_kR\"><div class=\"bodyPreviewCut-WbDJg_kR\" inert=\"\"><span><p><span>Japanese rubber futures climbed to a two-month high on Friday, with the market set for a third weekly gain supported by a weaker yen, though falling stocks and oil prices could cap further gains.</span></p><p><span>The Osaka Exchange (OSE) rubber contract for May delivery </span><span>, </span><span> rose 2.9 yen, or 0.63%, to 463.2 yen per kg.</span><span aria-hidden=\"true\" class=\"previewCut-WbDJg_kR\"><span> </span><span>The contract has gained almost 5% this week.</span></span></p></span></div><div aria-hidden=\"true\" class=\"fade-lhdCbI4z\"></div></div></div>",
-            "link": "https://www.tradingview.com/news/reuters.com,2026:newsml_L1N47M072:0-japan-futures-rise-to-2-month-high-set-for-3rd-weekly-gain/",
-            "pub_date": "2026-12-11 15:56:35",
-            "source": "Reuters",
             "kind": 1,
             "language": "en"
         }
