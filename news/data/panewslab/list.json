@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "01a26a13-8a58-752c-9a80-f5f8ae7f48bb",
+            "title": "Adam Back：比特币后量子升级不宜仅采用SHRINCS，需保留椭圆曲线选项",
+            "description": "PANews 12月12日消息，Blockstream联合创始人Adam Back在X平台发文称，比特币后量子升级不应只部署SHRINCS方案，还应保留椭圆曲线选项。他认为，SHRINCS本身稳健、具备长期安全性，但单独使用时存在明显缺陷：不支持公钥派生，也不兼容musig、p2ch，且签名更大。相比之下，保留椭圆曲线能让升级更平滑，使新方案贴合比特币现有协议所依赖的特性。 对于外界担心NIST曲线可能暗藏后门，Adam Back认为这种担忧缺乏依据：521r1的b系数以NUMS方式生成，而制定secp256k1的SECG同样将p521认证为secp521r1。",
+            "link": "https://www.panewslab.com/articles/01a26a13-8a58-752c-9a80-f5f8ae7f48bb",
+            "pub_date": "2026-12-12 19:46:35",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "01a269fa-b815-7377-8fca-ea7dd9c92b7e",
             "title": "何一：币安本轮钱包整理资金已完成，正并行推进抗量子化工程",
             "description": "PANews 12月12日消息，币安联合创始人何一发文称，目前正在进行分阶段的钱包体系整理。本轮资金经由调度环节，已全部打散转入此前公示的冷存储地址群，相关地址余额已清零，链上数据均可公开查证。 何一表示，钱包整理将分批持续进行，后续还有既定批次。抗量子化是长期的体系化工程，将与钱包整理并行推进。对于同行的过度解读，何一表示理解但不认同，具体进展以官方公告为准。",
@@ -186,16 +196,6 @@
             "description": "PANews 12月12日消息，以太坊联合创始人Vitalik Buterin发帖称，以太坊基金会（EF）运行GLM 5.3和DS4.1模型的推理服务器出现故障，他改用在笔记本电脑上本地运行的qwen4:35b模型。Vitalik表示，qwen4:35b修复bug的速度比预期更快。他随后补充，该模型运行中出现循环输出问题，已通过压缩上下文处理，后续计划测试Q6量化版本或经过循环优化的qwen4微调模型。",
             "link": "https://www.panewslab.com/articles/01a2691d-8fa1-7475-9e5a-452d6f01140a",
             "pub_date": "2026-12-12 15:17:54",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "01a2691d-3d1b-72f5-b379-d63c86db9e89",
-            "title": "Robinhood完成首笔周末交易，拟推出全天候交易服务",
-            "description": "PANews 12月12日消息，Robinhood联合创始人兼CEO Vlad Tenev在X平台发帖称，Robinhood已完成首笔周末交易，计划很快向客户推出每周7天、每天24小时的交易服务。他尚未公布具体上线日期。",
-            "link": "https://www.panewslab.com/articles/01a2691d-3d1b-72f5-b379-d63c86db9e89",
-            "pub_date": "2026-12-12 15:17:33",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
