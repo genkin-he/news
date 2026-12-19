@@ -1,6 +1,26 @@
 {
     "data": [
         {
+            "id": 1182501,
+            "title": "1Password Says Fake Interview Led to GitHub Token Theft and U.S. User Data Download",
+            "description": "According to ChainCatcher citing 1Password, the company completed its investigation into a November 2026 security incident in which attackers stole a developer’s GitHub CLI OAuth token through a fake job interview and downloaded records for some users in its U.S. environment.\n\nThe attackers posed as recruiters and persuaded a developer to download and complete a malicious coding challenge on a personal computer. They then used an SSH connection to access the developer’s company Linux device and steal the token. With it, they downloaded 1Password’s source code repository and, on November 19, pushed malicious code and marked it as a release, triggering deployment to a production backend service. The attackers used that service to download records from two database tables. The service was rolled back 24 minutes after the malicious version went live.\n\nThe downloaded data included names, email addresses, language settings, account identifiers and metadata; SRP verifier values; public keys; non-secret-format Secret Key prefixes and identifiers; verification tokens from some invitation and recovery emails; and private code repositories.\n\n1Password said its review of access logs found no evidence that vault data was accessed or downloaded. The downloaded data could not be used to log in to accounts or read vault contents. The malicious code ran only in one production service and did not alter the 1Password app, browser extensions or customer data. The incident was limited to the U.S. environment; Canada, Europe and other environments were unaffected. Not all user records were downloaded, and affected customers have been notified.\n\nThe company said it hired CrowdStrike to verify its investigation, containment and remediation work, and that it had found no evidence contradicting its conclusions.",
+            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=1182501&language=en-US",
+            "pub_date": "2026-12-19 18:20:53",
+            "source": "coinlive",
+            "kind": 2,
+            "language": "en"
+        },
+        {
+            "id": 1182500,
+            "title": "Zimbabwe’s CBZ Holdings Voluntarily Surrenders South African Bank License",
+            "description": "According to Bloomberg, Zimbabwe’s CBZ Holdings Ltd., the country’s largest lender, voluntarily gave up its South African license, which did not allow it to conduct commercial banking activities in the neighboring country.",
+            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=1182500&language=en-US",
+            "pub_date": "2026-12-19 18:22:39",
+            "source": "coinlive",
+            "kind": 2,
+            "language": "en"
+        },
+        {
             "id": 1182498,
             "title": "Moonshot AI Reveals Kimi K3.2 Flash, Its First Flash-Level Model With 1M Context",
             "description": "Moonshot AI's first Flash-level model, Kimi K3.2 Flash, has been revealed with a 1M context window. According to PANews, citing IT Home, X platform blogger @lyraxana said the model has been deployed and is being tested by early testers; it supports vision, video processing and reasoning. The blogger had previously said Kimi K3.2 completed its final key internal milestone and was expected to launch this month. LatePost previously reported that Moonshot AI's upcoming first Flash model would support inference using domestic chips.",
@@ -176,26 +196,6 @@
             "description": "Morgan Stanley bought about 57 BTC through its spot Bitcoin ETF, MSBT, this morning, worth about $2.61 million. According to Odaily, Arkham’s latest data show the firm holds about 11,709 BTC, valued at about $549 million; the purchase took place during a market decline.",
             "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=1182466&language=en-US",
             "pub_date": "2026-12-19 15:08:27",
-            "source": "coinlive",
-            "kind": 2,
-            "language": "en"
-        },
-        {
-            "id": 1182465,
-            "title": "Vitalik Questions DDH-Based FHE and Calls for Assumptions Resistant to Quantum and AI Attacks",
-            "description": "Ethereum co-founder Vitalik Buterin praised a new fully homomorphic encryption (FHE) construction but questioned reliance on DDH or any security assumption involving cyclic groups, citing potential threats from quantum computing and recent AI mathematics research. According to Odaily, cryptography researcher Seyoon Ragavan said his team developed the construction with the help of tools such as GPT; it relies only on the short-exponent Decisional Diffie–Hellman (DDH) assumption modulo N². The theorem was added to the latest revision of the paper and formally verified using Lean.\n\nRagavan’s team had previously proposed FHE schemes based on the DCR and LPN assumptions, as well as a quantum FHE scheme based on group actions. Buterin asked whether other assumptions, such as Planted Subset Sum, might offer better resistance to quantum computing and AI attacks.",
-            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=1182465&language=en-US",
-            "pub_date": "2026-12-19 15:00:41",
-            "source": "coinlive",
-            "kind": 2,
-            "language": "en"
-        },
-        {
-            "id": 1182459,
-            "title": "Guangdong Officials Point to Zhuhai Huafa Bond Plan as Debt Commitment",
-            "description": "According to Bloomberg, Guangdong provincial financial authorities cited Zhuhai Huafa Group Co.’s bond payment arrangements as evidence of its efforts to honor debt obligations amid liquidity concerns.",
-            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=1182459&language=en-US",
-            "pub_date": "2026-12-19 14:28:09",
             "source": "coinlive",
             "kind": 2,
             "language": "en"
