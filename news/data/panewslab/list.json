@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "01a28ea4-d517-70b4-b5d7-82affe27c3f7",
+            "title": "Lightning Labs敦促节点运营者升级至LND v0.22-beta，旧版本停止安全维护",
+            "description": "PANews 12月19日消息，据Bitcoin News报道，Lightning Labs敦促闪电网络节点运营者升级至LND v0.22-beta。该版本包含关键安全修复，目前已成为唯一受支持的LND版本线，0.21和0.20版本将不再获得更新及安全补丁。 新版本还支持节点选择通过可重复使用的BOLT 12 Offer接收付款，商家可使用同一个二维码收款，但暂不支持通过Offer付款。此外，Lightning Labs在主网测试中发现，轻客户端初始同步速度提升约2.4倍。其提出的后量子通道方案不包含在此次更新中，且需要修改比特币协议才能实现。",
+            "link": "https://www.panewslab.com/articles/01a28ea4-d517-70b4-b5d7-82affe27c3f7",
+            "pub_date": "2026-12-19 22:11:36",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "01a28e9c-c4e1-7204-a2e7-7519403b6ddf",
             "title": "EVAA：主池在攻击事件中损失约121万美元，漏洞涉及借贷池存款记账",
             "description": "PANews 12月19日消息，EVAA Protocol公布安全事件复盘称，12月19日，其主池遭攻击，约796,299 USDT、494,071 TON及少量其他资产被借出，总价值约121万美元。攻击者利用借贷池合约的存款记账漏洞，通过多个子账户反复操作，使池内记录的tsTON存款量接近于零，进而推高利率并虚增抵押品价值，最终借出其他资产。此次漏洞位于EVAA借贷池合约，而非tsTON本身，且此前审计未能发现。 EVAA称，事件未涉及管理员密钥泄露，预言机价格也均真实有效。主池及LP、Alts和Stable池均已暂停，所有协议操作目前仍处于暂停状态。",
@@ -186,16 +196,6 @@
             "description": "PANews 12月19日消息，据Cryptobriefing报道，Aptos CEO Avery Ching认为，Solana庞大的验证者规模将使其迁移至基于哈希的后量子签名方案面临结构性困难，因为每个验证者都需要处理体积更大的签名，网络开销将随验证者数量增加。Solana联合创始人Anatoly Yakovenko及Solana基金会首席产品官Vibhu对此反驳，称相关批评为FUD。Yakovenko表示，即使进行基础设计调整，每个验证者也只需约20 MB/s带宽。 Solana正在测试后量子签名方案，原型测试中交易处理速度约为每秒1.84万笔，并计划于2027年3月启用后量子密钥注册表。",
             "link": "https://www.panewslab.com/articles/01a28dd8-9b9d-70eb-adcd-f6c1968c3eda",
             "pub_date": "2026-12-19 18:28:32",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "01a28dd2-6300-7458-b3f1-f9074cfab054",
-            "title": "OpenAI发布语音模型GPT-Live-1.2：支持全双工实时视频，新增普通话音色",
-            "description": "PANews 12月19日消息，据金融界报道，OpenAI于当地时间12月18日发布新一代语音模型GPT-Live-1.2，原生支持全双工实时视频，并为ChatGPT新增包括普通话在内的15种音色。OpenAI称这是其迄今最智能、声音最自然的语音模型。 该模型可将全双工能力扩展至实时视频，在语音交流的同时持续处理摄像头或屏幕画面，自主判断何时开口，并将复杂推理任务交给其他前沿模型处理。用户可通过API调用全双工实时视频能力及新增的10种音色。",
-            "link": "https://www.panewslab.com/articles/01a28dd2-6300-7458-b3f1-f9074cfab054",
-            "pub_date": "2026-12-19 18:21:45",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
