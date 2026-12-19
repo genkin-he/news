@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "01a28e78-7c3e-75b0-8865-9d9a8fb2decf",
+            "title": "Solana联创提出AI代理任务调度规则，要求任务拆分并设置阶段性检查点",
+            "description": "PANews 12月19日消息，Solana联合创始人Toly提出Zeno任务调度方案（ZTS），要求AI代理在执行任务前估算所需工时并记录；预计超过2小时的任务应拆分为两个阶段，优先完成并提交可独立使用的简化模块或高风险部分，再推进剩余工作。每个阶段完成后需重新评估工作量，若仍超出2小时则继续拆分。 该方案还要求代理在预算节点提交已通过检查的成果，而非直接取消未完成任务，并在每个代码仓库中通过ZTS.md记录任务预估工时、拆分情况、实际耗时及代码行数，以持续校准后续任务的时间估算。",
+            "link": "https://www.panewslab.com/articles/01a28e78-7c3e-75b0-8865-9d9a8fb2decf",
+            "pub_date": "2026-12-19 21:23:10",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "01a28e77-7a8b-776d-bdf8-6b6ea69ae881",
             "title": "分析师：Gala与Fusionist跨链桥攻击或由同一攻击者实施，涉案资金流向存在重合",
             "description": "PANews 12月19日消息，分析师Specter发文称，Gala跨链桥约580万美元攻击事件的幕后攻击者，可能与11月22日Fusionist跨链桥攻击事件为同一人，后者造成超过180万美元损失。两起事件均涉及未经授权增发代币、跨链桥基础设施或部署者私钥疑似遭入侵，以及通过Tornado Cash转移资金等相似特征。 Specter追踪发现，Fusionist相关Tornado Cash存款中，按金额计算有90.26%的资金与其识别出的相关提现记录重合，并发现两起事件存在相似的跨链资金转移路径。不过，目前尚无官方调查结论证实两起攻击由同一人实施，相关关联仍属于分析师的链上调查判断。",
@@ -186,16 +196,6 @@
             "description": "PANews 12月19日消息，据IT之家报道，X平台博主@lyraxana爆料称，Kimi K3.2 Flash已部署，正由早期测试者测试。这是月之暗面推出的首款Flash级模型，在保留1M完整上下文窗口的同时，具备视觉、视频处理及推理能力。 该博主此前还称，Kimi K3.2已在内部完成最后一个关键节点，预计本月发布。另据晚点LatePost此前爆料，月之暗面近期将发布的首款Flash模型将能用国产芯片推理。",
             "link": "https://www.panewslab.com/articles/01a28dcc-00de-74b2-8117-8cc2737fe0da",
             "pub_date": "2026-12-19 18:14:46",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "01a28dba-72dc-7146-89a2-70ef14061fcb",
-            "title": "1Password因11月数据泄露事件决定淘汰公司Linux设备",
-            "description": "PANews 12月19日消息，1Password发布安全事件调查报告称，2026年11月，攻击者通过虚假招聘编程测试入侵一名开发人员的设备，窃取其GitHub令牌并推送恶意代码，最终通过发布流程进入生产环境，下载部分美国用户账户记录。1Password在恶意代码上线24分钟后回滚服务，并撤销相关凭证。 1Password表示，未发现用户加密保险库数据遭到访问或下载，相关数据也无法用于登录账户或读取保险库内容。此次事件仅涉及美国服务环境，欧洲、加拿大等其他区域未受影响。1Password已撤销或轮换可能暴露的凭证，限制Linux设备访问敏感公司资源，并计划全面停止内部使用公司Linux设备。",
-            "link": "https://www.panewslab.com/articles/01a28dba-72dc-7146-89a2-70ef14061fcb",
-            "pub_date": "2026-12-19 17:55:36",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
