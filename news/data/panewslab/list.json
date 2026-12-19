@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "01a28e7f-fe3c-7136-a633-cf25fedb5f83",
+            "title": "Shielded CSV已在比特币主网上线，支持隐私批量支付与后量子证明",
+            "description": "PANews 12月19日消息，据Bitcoin News报道，Shielded CSV（屏蔽式客户端验证）已在比特币主网上线，这是一个构建于比特币之上的实验性支付系统，面向需要发送大量小额支付的个人和企业。发送方无需将每笔付款上链，而是把整批记录中的一条写入比特币。每个收款人可私下验证自己的付款。在团队示例中，1000笔付款在计入开销前仅留下约120字节，且不向链上观察者透露收款人和金额。其证明设计用于抵抗量子攻击，但演示仍使用Schnorr签名发布批次，因此并非完全后量子。当前上线的是未经审计的演示，相关代币没有BTC支撑，比特币和闪电网络提现功能已禁用。",
+            "link": "https://www.panewslab.com/articles/01a28e7f-fe3c-7136-a633-cf25fedb5f83",
+            "pub_date": "2026-12-19 21:31:22",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "01a28e78-7c3e-75b0-8865-9d9a8fb2decf",
             "title": "Solana联创提出AI代理任务调度规则，要求任务拆分并设置阶段性检查点",
             "description": "PANews 12月19日消息，Solana联合创始人Toly提出Zeno任务调度方案（ZTS），要求AI代理在执行任务前估算所需工时并记录；预计超过2小时的任务应拆分为两个阶段，优先完成并提交可独立使用的简化模块或高风险部分，再推进剩余工作。每个阶段完成后需重新评估工作量，若仍超出2小时则继续拆分。 该方案还要求代理在预算节点提交已通过检查的成果，而非直接取消未完成任务，并在每个代码仓库中通过ZTS.md记录任务预估工时、拆分情况、实际耗时及代码行数，以持续校准后续任务的时间估算。",
@@ -186,16 +196,6 @@
             "description": "PANews 12月19日消息，据金融界报道，Meta宣布开源新一代多模态AI模型Muse Glimmer 1.5，采用300亿参数的稠密架构，可在配备单张消费级显卡的个人电脑或Mac上本地运行，断网也能使用。通过4位KV缓存量化技术，仅需32GB内存即可支持100万Token上下文窗口。 Meta此次推出INT4和NVFP4两种量化版本，分别适配苹果芯片及AMD、英特尔等硬件，以及英伟达Blackwell及更新架构显卡。拥有24GB显存的用户可支持51.2万Token上下文窗口。模型原生支持图像及视频输入，暂不支持音频，能够处理复杂编程、多步骤智能体任务及知识型工作。",
             "link": "https://www.panewslab.com/articles/01a28dd0-47f1-7006-b98f-6175d4c4a3a1",
             "pub_date": "2026-12-19 18:19:27",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "01a28dcc-00de-74b2-8117-8cc2737fe0da",
-            "title": "月之暗面首款Flash级模型Kimi K3.2 Flash曝光，保留百万上下文",
-            "description": "PANews 12月19日消息，据IT之家报道，X平台博主@lyraxana爆料称，Kimi K3.2 Flash已部署，正由早期测试者测试。这是月之暗面推出的首款Flash级模型，在保留1M完整上下文窗口的同时，具备视觉、视频处理及推理能力。 该博主此前还称，Kimi K3.2已在内部完成最后一个关键节点，预计本月发布。另据晚点LatePost此前爆料，月之暗面近期将发布的首款Flash模型将能用国产芯片推理。",
-            "link": "https://www.panewslab.com/articles/01a28dcc-00de-74b2-8117-8cc2737fe0da",
-            "pub_date": "2026-12-19 18:14:46",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
