@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": 1182552,
+            "title": "Specter Says Gala and Fusionist Bridge Attacks May Share an Attacker",
+            "description": "On-chain analyst Specter said the attacks on the Gala and Fusionist bridges may have been carried out by the same attacker. According to Foresight News, the Gala bridge attack caused losses of about $5.8 million, while the Fusionist bridge incident resulted in losses exceeding $1.8 million. Specter said funds stolen from Gala were bridged to Solana, and their subsequent movement overlapped with addresses that withdrew from Tornado Cash and were linked to Fusionist. Both incidents involved bridge infrastructure breaches, suspected deployer private-key leaks, unauthorized minting, blockchain gaming platforms as targets, and similar cross-chain laundering methods.",
+            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=1182552&language=en-US",
+            "pub_date": "2026-12-19 21:49:43",
+            "source": "coinlive",
+            "kind": 2,
+            "language": "en"
+        },
+        {
             "id": 1182549,
             "title": "Bitcoin News | Ahr999 Indicator Stays Below 0.3 for 31st Straight Day, Now at 0.16",
             "description": "Bitcoin's Ahr999 indicator stood at 0.16 on December 19, up slightly from the day before, BlockBeats reported. It has now been below 0.3 for 31 straight days. Readings below 0.3 are rare and are seen as a sign of extreme undervaluation, mostly during major crashes or market panics.The indicator fell below 0.45, its \"buy the dip\" line, on November 6 and has stayed below it for 43 straight days. Bitcoin's 200-day dollar-cost average, the average price of buying a fixed amount every day for 200 days, is $68,110. At about $47,280, bitcoin is roughly 31% below that level. The previous stretch below 0.45, from May 29 to August 19 this year, lasted 82 days. In total, the indicator has spent 775 days below 0.45, according to BlockBeats.The Ahr999 indicator combines two measures: bitcoin's price relative to its 200-day dollar-cost average, and its price relative to a long-term growth trend. Investors who buy at regular intervals use it to time their purchases. It hit a record low of 0.141 on December 5.",
@@ -186,16 +196,6 @@
             "description": "According to Bloomberg, the European Central Bank and Bank of Japan raised interest rates a week after a similar move by the US Federal Reserve, as monetary officials in the world’s top economies aim to curb inflation.",
             "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=1182504&language=en-US",
             "pub_date": "2026-12-19 18:44:31",
-            "source": "coinlive",
-            "kind": 2,
-            "language": "en"
-        },
-        {
-            "id": 1182501,
-            "title": "1Password Says Fake Interview Led to GitHub Token Theft and U.S. User Data Download",
-            "description": "According to ChainCatcher citing 1Password, the company completed its investigation into a November 2026 security incident in which attackers stole a developer’s GitHub CLI OAuth token through a fake job interview and downloaded records for some users in its U.S. environment.\n\nThe attackers posed as recruiters and persuaded a developer to download and complete a malicious coding challenge on a personal computer. They then used an SSH connection to access the developer’s company Linux device and steal the token. With it, they downloaded 1Password’s source code repository and, on November 19, pushed malicious code and marked it as a release, triggering deployment to a production backend service. The attackers used that service to download records from two database tables. The service was rolled back 24 minutes after the malicious version went live.\n\nThe downloaded data included names, email addresses, language settings, account identifiers and metadata; SRP verifier values; public keys; non-secret-format Secret Key prefixes and identifiers; verification tokens from some invitation and recovery emails; and private code repositories.\n\n1Password said its review of access logs found no evidence that vault data was accessed or downloaded. The downloaded data could not be used to log in to accounts or read vault contents. The malicious code ran only in one production service and did not alter the 1Password app, browser extensions or customer data. The incident was limited to the U.S. environment; Canada, Europe and other environments were unaffected. Not all user records were downloaded, and affected customers have been notified.\n\nThe company said it hired CrowdStrike to verify its investigation, containment and remediation work, and that it had found no evidence contradicting its conclusions.",
-            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=1182501&language=en-US",
-            "pub_date": "2026-12-19 18:20:53",
             "source": "coinlive",
             "kind": 2,
             "language": "en"
