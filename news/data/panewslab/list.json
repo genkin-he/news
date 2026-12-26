@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "01a2b11a-e05f-7249-97c4-4b8a7360a037",
+            "title": "Boss Info AG旗下Brokerbot遭重入攻击，损失11,125枚BOSS",
+            "description": "PANews 12月26日消息，ExVul发帖称，以太坊上Boss Info AG的Brokerbot遭攻击，单笔交易损失11,125枚BOSS。攻击者把同一笔ZCHF付款重复用于50次购买，随后将所得股份代币换成23.4167枚ETH（未扣除Gas）。漏洞出在PaymentHub合约的payFromERC20AndNotify函数：该函数会先记录Brokerbot的ZCHF余额，再调用攻击者提供代币的transferFrom。攻击者的代币借此重入PaymentHub 49次，每次调用读到的都是同一个初始余额。",
+            "link": "https://www.panewslab.com/articles/01a2b11a-e05f-7249-97c4-4b8a7360a037",
+            "pub_date": "2026-12-26 14:47:38",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "01a2b102-5645-729d-802a-337ae9abcfc6",
             "title": "Salus：已协调Bybit冻结约60万美元Coinbase被盗资金",
             "description": "PANews 12月26日消息，安全机构Salus在X平台发帖称，在调查Coinbase被盗事件过程中，团队追踪到攻击者关联地址在以太坊、Base、Arbitrum和Optimism网络通过17笔交易向6个Bybit充值地址累计转入约60.41万枚USDC（约60万美元），目前已协调Bybit对涉案资金采取冻结措施。进一步分析显示，该攻击的准备阶段始于逾两个月前，团队通过交叉比对提币金额、交易间隔、代币兑换及洗钱模式，还识别出此前未披露的相关地址，目前仍在继续追踪剩余资金。",
@@ -186,16 +196,6 @@
             "description": "PANews 12月26日消息，据《华尔街日报》调查报道，朝鲜黑客在针对逾1400名受害者的行动中，利用Google Gemini、Anthropic Claude、OpenAI ChatGPT和xAI Grok等美国AI工具，协助诱骗受害者、窃取人脸信息用于视频通话、编写恶意软件及筛查窃取文件。美国联邦调查局（FBI）称，该行动共窃取约4亿美元加密货币。调查还发现，在今年10月币安约60亿美元失窃事件发生前，另一批朝鲜黑客已入侵至少5名币安员工电脑，其中包括2名高管。",
             "link": "https://www.panewslab.com/articles/01a2b029-267a-71c5-9468-5858766c7e2b",
             "pub_date": "2026-12-26 10:23:36",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "01a2b021-6797-74e4-9471-7ae72998dce5",
-            "title": "何一：Coinbase将解决其漏洞问题，Brian Armstrong是一位强大的CEO",
-            "description": "PANews 12月26日消息，币安联合创始人何一在X平台发文称，Coinbase将解决其漏洞问题，并表示Brian Armstrong是一位强大的CEO。 何一上述表态针对的是Coinbase披露的圣诞节资金被盗事件。",
-            "link": "https://www.panewslab.com/articles/01a2b021-6797-74e4-9471-7ae72998dce5",
-            "pub_date": "2026-12-26 10:15:08",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
