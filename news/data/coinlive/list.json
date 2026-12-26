@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": 1185773,
+            "title": "Kyle Samani Sells 170,489 SOL, Bringing Sales to 1.73 Million in Less Than a Month",
+            "description": "Kyle Samani sold another 170,489 SOL eight hours ago, worth $10.4 million. According to Odaily, Lookonchain reported that he has sold a total of 1.73 million SOL, worth $108 million, in less than a month.",
+            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=1185773&language=en-US",
+            "pub_date": "2026-12-26 10:00:10",
+            "source": "coinlive",
+            "kind": 2,
+            "language": "en"
+        },
+        {
             "id": 1185772,
             "title": "SemiAnalysis: Top 10% of Users Account for 58% of Token Spending",
             "description": "According to ChainCatcher citing SemiAnalysis, the top 10% of its users account for 58% of total AI token spending, while the top 25% account for about 80%, based on the research firm's internal data. The remaining 75% of users account for 20% of spending. The distribution has stayed between 73% and 86% since early July.\n\nComparing two 30-day periods as of September 23 and December 22, most users in the top 25% by average weekly token spending remained in that group. Rankings across the periods had a correlation coefficient of 0.71.\n\nThe top 10% of users now spend an average of about $10,800 per week, roughly double the $5,300 recorded in early July. The top 25% spend an average of about $6,100 per week, up from $3,500 in early July.\n\nSemiAnalysis said AI token consumption follows a power-law distribution, and that the time users save through AI brings benefits far greater than token costs, leaving them little incentive to reduce usage. The firm expects this spending structure to continue in 2027, with the top 25% likely to account for nearly 80% of token spending.",
@@ -186,16 +196,6 @@
             "description": "Looputo said an attacker stole 301.786 WETH after obtaining a Keeper private key and targeting two automated looping lending markets on Ethereum on December 21, 2026, causing an estimated $438,000 in losses.\n\nAccording to Odaily, the protocol’s postmortem identified the markets as Aave v3 wstETH/WETH and weETH/WETH and said the key had been stored on a hot server. The attacker used the Keeper role’s privileged permissions to call the deleveraging function, move collateral to a contract they controlled and exchange it for WETH. Looputo said the smart contracts had no exploitable logic vulnerability and attributed the loss to the exposed key and misuse of Keeper permissions.\n\nAfter detecting the attack, Looputo set system LTV to zero and replaced the Keeper with a burn address to prevent further actions. The stolen funds remain mainly in the attacker’s wallet. Looputo offered a white-hat bounty, requesting the return of 271.61 WETH by 16:00 UTC on December 25, while allowing the attacker to keep the remaining 10% as a bounty. The project is working with exchanges, blockchain analytics firms and law enforcement to trace the funds, and said it will announce a compensation plan for affected users separately. The protocol will remain restricted until new security controls are in place.",
             "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=1185742&language=en-US",
             "pub_date": "2026-12-26 08:02:44",
-            "source": "coinlive",
-            "kind": 2,
-            "language": "en"
-        },
-        {
-            "id": 1185741,
-            "title": "BNB Chain Tests Quantum-Resistant Transfers on BSC Testnet",
-            "description": "BNB Chain announced on X that end-to-end post-quantum transfers are working on BSC Testnet as it prepares for the Hooke mainnet upgrade. The network is focused on reducing performance costs while protecting user assets and network stability.\n\nLarger post-quantum signatures increase the data required per transaction, resulting in bigger blocks and lower throughput.",
-            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=1185741&language=en-US",
-            "pub_date": "2026-12-26 08:04:03",
             "source": "coinlive",
             "kind": 2,
             "language": "en"
