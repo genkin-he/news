@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": 1185858,
+            "title": "Tezos Plans Phased Post-Quantum Mainnet Upgrade for Early 2027",
+            "description": "According to ChainCatcher citing The Fintech Times, Tezos plans to roll out a post-quantum mainnet upgrade in phases starting in early 2027. The first phase would upgrade account security, allowing users to add post-quantum signing keys, including ML-DSA, FAEST, and SLH-DSA, to existing accounts without moving assets or changing wallet addresses. Users could also set an offline emergency recovery key based on Leighton-Micali signatures (LMS) to recover funds if a signature scheme is broken and deprecated.\n\nTezos co-founder Arthur Breitman published a draft design on the Tezos Agora forum on December 7. The first-phase upgrade is expected to be submitted for an on-chain governance vote in late 2026 or early 2027, and implementation would require validator approval. Later upgrades would address post-quantum consensus signatures and the data availability layer.\n\nTezos introduced experimental support for ML-DSA-44 signatures through the Ushuaia upgrade in June 2026 and launched the post-quantum testnet Quantumnet in September.",
+            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=1185858&language=en-US",
+            "pub_date": "2026-12-26 17:55:33",
+            "source": "coinlive",
+            "kind": 2,
+            "language": "en"
+        },
+        {
             "id": 1185856,
             "title": "Nexi Cyber Incident Affected About 42,000 Transactions",
             "description": "According to Bloomberg, Nexi SpA said a cyber incident disclosed earlier this week affected about 42,000 transactions and a limited number of customers. The Italian payments group sought to reassure clients about the data breach.",
@@ -186,16 +196,6 @@
             "description": "Manta Network co-founder Victor Ji said on X that Manta Pacific has paused block production while the team investigates an anomaly. According to Foresight News, the investigation has found no indication of a vulnerability affecting user funds, but identified a highly anomalous, effectively empty block, apart from system transactions, that caused problems with derivation. The team said it will provide an update after the issue is fixed.",
             "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=1185813&language=en-US",
             "pub_date": "2026-12-26 14:38:43",
-            "source": "coinlive",
-            "kind": 2,
-            "language": "en"
-        },
-        {
-            "id": 1185812,
-            "title": "Boss Token Reentrancy Attack Steals 11,125 BOSS, Exchanged for 23.42 ETH",
-            "description": "According to ChainCatcher, Boss Token’s Brokerbot on Ethereum was attacked in a flash-loan-style reentrancy exploit. The attacker obtained 11,125 BOSS in a single transaction and exchanged the tokens for 23.4167 ETH before gas fees.\n\nThe vulnerability was in the PaymentHub contract. During a transferFrom call, a malicious token repeatedly reentered PaymentHub, triggering 49 outer calls. Each call read the same initial ZCHF balance, allowing one genuine ZCHF deposit to pass multiple balance checks, although the exchanges were actually paid for with SHIB rather than ZCHF. PaymentHub then instructed Brokerbot to release BOSS tokens, resulting in the theft.",
-            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=1185812&language=en-US",
-            "pub_date": "2026-12-26 14:40:49",
             "source": "coinlive",
             "kind": 2,
             "language": "en"
