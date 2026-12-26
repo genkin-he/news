@@ -1,6 +1,36 @@
 {
     "data": [
         {
+            "id": 1185813,
+            "title": "Manta Co-Founder: Manta Pacific Pauses Block Production as Team Investigates",
+            "description": "Manta Network co-founder Victor Ji said on X that Manta Pacific has paused block production while the team investigates an anomaly. According to Foresight News, the investigation has found no indication of a vulnerability affecting user funds, but identified a highly anomalous, effectively empty block, apart from system transactions, that caused problems with derivation. The team said it will provide an update after the issue is fixed.",
+            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=1185813&language=en-US",
+            "pub_date": "2026-12-26 14:38:43",
+            "source": "coinlive",
+            "kind": 2,
+            "language": "en"
+        },
+        {
+            "id": 1185812,
+            "title": "Boss Token Reentrancy Attack Steals 11,125 BOSS, Exchanged for 23.42 ETH",
+            "description": "According to ChainCatcher, Boss Token’s Brokerbot on Ethereum was attacked in a flash-loan-style reentrancy exploit. The attacker obtained 11,125 BOSS in a single transaction and exchanged the tokens for 23.4167 ETH before gas fees.\n\nThe vulnerability was in the PaymentHub contract. During a transferFrom call, a malicious token repeatedly reentered PaymentHub, triggering 49 outer calls. Each call read the same initial ZCHF balance, allowing one genuine ZCHF deposit to pass multiple balance checks, although the exchanges were actually paid for with SHIB rather than ZCHF. PaymentHub then instructed Brokerbot to release BOSS tokens, resulting in the theft.",
+            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=1185812&language=en-US",
+            "pub_date": "2026-12-26 14:40:49",
+            "source": "coinlive",
+            "kind": 2,
+            "language": "en"
+        },
+        {
+            "id": 1185811,
+            "title": "Strive CEO Matt Cole Calls Bitcoin Drop a Potential Buying Opportunity of a Lifetime",
+            "description": "Strive Chairman and CEO Matt Cole said Bitcoin’s decline could present one of the best buying opportunities in its history, with the cryptocurrency trading nearly 40% below its 200-week moving average at the time of his remarks. According to crypto.news, Cole made the comments in a Dec. 17 interview, saying the market had priced in more risk than he believes is warranted.\n\nStrive continued buying Bitcoin during the downturn. A Dec. 21 filing with the U.S. Securities and Exchange Commission said the Nasdaq-listed company bought 40 BTC between Dec. 12 and Dec. 18 at an average price of $45,541 per coin, including fees and expenses. The purchase brought its holdings to 44,350 BTC; it also held $422.2 million in cash and cash equivalents at the end of the reporting period.\n\nCole cited concerns about quantum computing and Bitcoin’s underlying security as factors weighing on the market. He expects developers’ security work to be completed around mid-2027, though some estimates he cited put an upgrade as early as the first quarter. He also said rising U.S. government debt and concerns about the dollar’s purchasing power could increase demand for Bitcoin, whose supply is capped at 21 million coins.\n\nCole expects the Federal Reserve to be nearing the end of its interest-rate hiking cycle by June next year. On Dec. 9, the Fed raised rates by 25 basis points to a range of 4% to 4.25%. Annual core personal consumption expenditures inflation rose to 3.4% in November from 3.3% in October.",
+            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=1185811&language=en-US",
+            "pub_date": "2026-12-26 14:43:15",
+            "source": "coinlive",
+            "kind": 2,
+            "language": "en"
+        },
+        {
             "id": 1185808,
             "title": "European Gas Storage 25% Below Five-Year Average Ahead of Christmas",
             "description": "According to Sina Finance, European underground gas storage was 25% below its five-year average ahead of Christmas after about 44% of stored gas had been withdrawn, according to Gas Infrastructure Europe data. As of December 23, storage stood at 54.77%, compared with a 2021–2025 average of 73.3%. Reserves totaled 54.9 billion cubic meters, below the five-year average of 73.6 billion cubic meters.\n\nEurope began its withdrawal season on October 29, and net withdrawals reached 20.8 billion cubic meters by December 23. During the injection season from April 4 to October 28, 47.2 billion cubic meters was added to storage; 44.1% of the gas accumulated for winter had since been withdrawn.",
@@ -166,36 +196,6 @@
             "description": "According to ChainCatcher citing Whale Alert, USDC Treasury minted 250 million USDC in a single transaction on the Solana mainnet at 10:37 AM (UTC+8) today.",
             "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=1185783&language=en-US",
             "pub_date": "2026-12-26 10:45:28",
-            "source": "coinlive",
-            "kind": 2,
-            "language": "en"
-        },
-        {
-            "id": 1185781,
-            "title": "Helius CEO Mert: Self-Custody Could Be Safer Than Banks in Much of the Market if Implemented",
-            "description": "Helius CEO Mert said self-custody could be safer than banks in a substantial part of the market if it can be implemented in practice. According to Odaily, Mert wrote on X that AI can exploit complex systems that depend on human cognitive limitations, and that banking systems are more complex than the simple core of blockchains such as Bitcoin. He said banks have decades of legacy software and technical debt, large workforces, third-party dependencies and internal management tools, and connections to numerous external systems, all of which could be compromised. Mert added that after post-quantum cryptography, bank-held assets could reasonably be considered riskier than blockchain-held assets if account controls are comparable, such as through diversified multifactor authentication. He noted that many banks still use selfie or voice verification, which AI can easily fake.",
-            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=1185781&language=en-US",
-            "pub_date": "2026-12-26 10:39:48",
-            "source": "coinlive",
-            "kind": 2,
-            "language": "en"
-        },
-        {
-            "id": 1185778,
-            "title": "Whale Converts 5,105 BTC Into 164,000 ETH",
-            "description": "According to ChainCatcher citing Lookonchain, an unidentified whale has converted a total of 5,105 BTC into 164,145 ETH since November 24. Of the ETH acquired, 121,892 ETH has been staked.",
-            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=1185778&language=en-US",
-            "pub_date": "2026-12-26 10:20:44",
-            "source": "coinlive",
-            "kind": 2,
-            "language": "en"
-        },
-        {
-            "id": 1185775,
-            "title": "Tokyo Electric Power Grid Sells Agile Energy X, Which Plans Bitcoin Mining Restart Using Hot Spring-Associated Gas",
-            "description": "Tokyo Electric Power Grid transferred all shares in its bitcoin mining subsidiary Agile Energy X to XEA Solutions on August 18, 2026. According to Odaily, XEA Solutions is wholly owned by Agile Energy X President Kenji Tateiwa. Tokyo Electric Power described the transfer as a “second start” but did not disclose the sale price or reason; it said it no longer holds shares in Agile Energy X or has directors or executives at the company.\n\nAgile Energy X was established in 2022 with an initial investment of 350 million yen from Tokyo Electric Power to mine bitcoin using surplus renewable energy that the grid could not absorb. Now operating independently, it plans to expand and advance a project in Toyotomi, Hokkaido, using surplus natural gas associated with hot springs to generate power for mining machines. The project also plans to use the machines’ waste heat for land-based fish farming and hydroponic vegetables.\n\nThe project was initially scheduled to begin in April 2026 but remained at a small-scale demonstration stage as of the report, operating only at a cafe inside a local hot spring visitor center. A company representative said further expansion depends on securing funding and discussions with local authorities, regulators and business partners.",
-            "link": "https://www.coinlive.com/mobile/hot-news/detail/?id=1185775&language=en-US",
-            "pub_date": "2026-12-26 10:05:39",
             "source": "coinlive",
             "kind": 2,
             "language": "en"
