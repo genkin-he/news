@@ -1,6 +1,16 @@
 {
     "data": [
         {
+            "id": "01a2b11f-1171-74db-bda7-80db61a58f49",
+            "title": "Manta Pacific暂停区块生产，Bithumb已临时暂停MANTA充提",
+            "description": "Manta Network联合创始人Victor Ji在X平台表示，Manta Pacific目前已暂停区块生产，团队正在调查相关异常情况。受此影响，韩国交易所Bithumb已于北京时间12月26日10:25起临时暂停MANTA的充值和提现服务，期间交易保持正常，恢复时间将在网络稳定后另行公告。",
+            "link": "https://www.panewslab.com/articles/01a2b11f-1171-74db-bda7-80db61a58f49",
+            "pub_date": "2026-12-26 14:52:13",
+            "source": "panewslab",
+            "kind": 2,
+            "language": "zh-CN"
+        },
+        {
             "id": "01a2b11a-e05f-7249-97c4-4b8a7360a037",
             "title": "Boss Info AG旗下Brokerbot遭重入攻击，损失11,125枚BOSS",
             "description": "PANews 12月26日消息，ExVul发帖称，以太坊上Boss Info AG的Brokerbot遭攻击，单笔交易损失11,125枚BOSS。攻击者把同一笔ZCHF付款重复用于50次购买，随后将所得股份代币换成23.4167枚ETH（未扣除Gas）。漏洞出在PaymentHub合约的payFromERC20AndNotify函数：该函数会先记录Brokerbot的ZCHF余额，再调用攻击者提供代币的transferFrom。攻击者的代币借此重入PaymentHub 49次，每次调用读到的都是同一个初始余额。",
@@ -186,16 +196,6 @@
             "description": "PANews 12月26日消息，据Lookonchain监测，自11月24日以来，某巨鲸已累计将5,105枚BTC兑换为164,145枚ETH，其中121,892枚ETH已质押，占兑换所得的约74.3%。按发帖时价格计算，兑换所得ETH总价值约2.61亿美元。",
             "link": "https://www.panewslab.com/articles/01a2b027-cace-7328-b992-dd59a1608b6f",
             "pub_date": "2026-12-26 10:22:07",
-            "source": "panewslab",
-            "kind": 2,
-            "language": "zh-CN"
-        },
-        {
-            "id": "01a2b029-267a-71c5-9468-5858766c7e2b",
-            "title": "WSJ调查：朝鲜黑客利用美国AI工具窃取约4亿美元加密货币",
-            "description": "PANews 12月26日消息，据《华尔街日报》调查报道，朝鲜黑客在针对逾1400名受害者的行动中，利用Google Gemini、Anthropic Claude、OpenAI ChatGPT和xAI Grok等美国AI工具，协助诱骗受害者、窃取人脸信息用于视频通话、编写恶意软件及筛查窃取文件。美国联邦调查局（FBI）称，该行动共窃取约4亿美元加密货币。调查还发现，在今年10月币安约60亿美元失窃事件发生前，另一批朝鲜黑客已入侵至少5名币安员工电脑，其中包括2名高管。",
-            "link": "https://www.panewslab.com/articles/01a2b029-267a-71c5-9468-5858766c7e2b",
-            "pub_date": "2026-12-26 10:23:36",
             "source": "panewslab",
             "kind": 2,
             "language": "zh-CN"
